@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 390" width="960" height="390" role="img" aria-labelledby="title desc">
-  <title id="title">María Claudia — DevOps Engineer</title>
-  <desc id="desc">A city-pop styled terminal profile card with María Claudia's location, mission and technical focus.</desc>
+  <title id="title">Daxi754 — Principiante</title>
+  <desc id="desc">A city-pop styled terminal profile card with Daxi754's location, mission and technical focus.</desc>
   <defs>
     <linearGradient id="sky" x1="0" x2="1" y1="0" y2="1">
       <stop stop-color="#c7a4f5"/>
@@ -17,26 +17,26 @@
   <circle cx="35" cy="35" r="5" fill="#f3a0b5"/>
   <circle cx="54" cy="35" r="5" fill="#f1d09a"/>
   <circle cx="73" cy="35" r="5" fill="#9de4d1"/>
-  <text x="98" y="41" fill="#8f91a8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15">macu-dev  ·  profile shell  ·  online</text>
+  <text x="98" y="41" fill="#8f91a8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15">Daxi754  ·  profile shell  ·  online</text>
   <path d="M29 58H931" stroke="#343441"/>
 
   <rect x="29" y="78" width="594" height="271" rx="9" fill="#1d1d23" stroke="#b99af0" stroke-width="1.5"/>
   <text x="48" y="111" fill="#76d8d2" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="20" font-weight="700">❯ whoami</text>
-  <text x="48" y="143" fill="#b8b9ca" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18">maría_claudia</text>
+  <text x="48" y="143" fill="#b8b9ca" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18">Daxi754</text>
   <text x="206" y="143" fill="#8f91a8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18">—</text>
-  <text x="231" y="143" fill="#f3d29b" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18">DevOps Engineer</text>
+  <text x="231" y="143" fill="#f3d29b" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18">Principiante</text>
 
   <path d="M48 166H604" stroke="#343441"/>
   <text x="48" y="196" fill="#8f91a8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17">context:</text>
-  <text x="166" y="196" fill="#c7a4f5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17">Rosario, Argentina  🇦🇷</text>
+  <text x="166" y="196" fill="#c7a4f5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17">República Dominicana  🇩🇴</text>
   <text x="48" y="225" fill="#8f91a8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17">mission:</text>
-  <text x="166" y="225" fill="#9de4d1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17">crear sistemas confiables y automatizados</text>
+  <text x="166" y="225" fill="#9de4d1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17">aprender y crear cosas para la web</text>
 
   <text x="48" y="267" fill="#76d8d2" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="20" font-weight="700">❯ ls expertise/</text>
-  <text x="48" y="299" fill="#f3a0b5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16">cloud-native/</text>
-  <text x="214" y="299" fill="#b8b9ca" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16">AWS · Azure</text>
-  <text x="48" y="326" fill="#f3a0b5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16">platform/</text>
-  <text x="214" y="326" fill="#b8b9ca" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16">K8s · CI/CD · IaC · Observability</text>
+  <text x="48" y="299" fill="#f3a0b5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16">frontend/</text>
+  <text x="214" y="299" fill="#b8b9ca" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16">HTML . CSS</text>
+  <text x="48" y="326" fill="#f3a0b5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16">herramientas/</text>
+  <text x="214" y="326" fill="#b8b9ca" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16">Git · GitHub · Linux</text>
 
   <rect x="651" y="78" width="280" height="271" rx="9" fill="#1d1d23" stroke="#b99af0" stroke-width="1.5"/>
   <text x="674" y="111" fill="#f3d29b" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17">city-pop runtime</text>

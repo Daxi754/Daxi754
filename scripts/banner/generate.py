@@ -38,9 +38,9 @@ PREFERRED_LOGO_ORDER = ("linux", "kubernetes")
 
 YAML_ROWS = [
     (0, "profile", ""),
-    (1, "subject", "Maria Claudia"),
+    (1, "subject", "Daxi754"),
     (1, "role", "DevOps Engineer"),
-    (1, "origin", "Rosario, Argentina"),
+    (1, "origin", "República Dominicana"),
     (1, "focus", "CI/CD · Cloud Native · IaC"),
     (1, "status", "Automatizacion · Escalado · Despliegue"),
     (1, "toolchain", "Terraform · Helm · GitHub Actions"),
@@ -52,8 +52,8 @@ YAML_ROWS = [
     (1, "automation", "Python · Bash · JavaScript"),
     (0, "contact", ""),
     (1, "linkedin", "/in/mcperezes"),
-    (1, "github", "macu-dev"),
-    (1, "timezone", "UTC-3 · Rosario"),
+    (1, "github", "Daxi754"),
+    (1, "timezone", "UTC-4 · Santiago"),
 ]
 
 THEMES = {
@@ -338,7 +338,7 @@ def render_svg(
         '<svg xmlns="http://www.w3.org/2000/svg" '
         f'width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" '
         'aria-labelledby="title desc">',
-        "<title id=\"title\">Maria Claudia's live system profile</title>",
+        "<title id=\"title\">Daxi754's live system profile</title>",
         '<desc id="desc">Animated terminal profile with a dithered portrait and '
         "DevOps tool silhouettes.</desc>",
         "<defs>",
@@ -473,7 +473,7 @@ def render_svg(
             f'stroke="{t["chrome"]}"/>',
             f'<text x="1062" y="111" text-anchor="middle" fill="{t["chrome"]}" '
             'font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="13" '
-            'font-weight="700">@macu-dev</text>',
+            'font-weight="700">@Daxi754</text>',
         ]
     )
 
